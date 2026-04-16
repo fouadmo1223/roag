@@ -775,6 +775,30 @@ footer.footer {
   margin: 0px auto;
 }
 
+.footer-contact {
+  text-align: center;
+}
+
+.footer-email {
+  display: inline-block;
+  color: #2d3291;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  margin-bottom: 8px;
+  direction: ltr;
+}
+
+
+
+.footer-address {
+  font-style: normal;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
 .photo-section {
   padding: 70px 0;
 }
